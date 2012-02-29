@@ -1,0 +1,36 @@
+# Using Eclipse and GKN
+
+This page describes how to setup Eclipse as IDE for GKN. Note that GKN is based on [ant](http://ant.apache.org/) so you can always build it directly from the command line by typing `ant`.
+
+We assume that you already cloned GKN to your local machine. If not please do so.
+
+## Prerequisites 
+
+### ANT
+
+...
+
+### KNIME SDK
+GKN requires the [KNIME](http://knime.org/) SDK. So please [download](http://knime.org/downloads/overview) and extract it. 
+
+## Configure your working copy
+
+You need to tell GKN where the KNIME SDK was installed. So please open the `build.properties` file and set the `knimeSDKpath` variable to the path of your KNIME SDK. To prevent that git wants to add your changes to the `build.properties` file to the repository type 
+
+`git update-index --assume-unchanged build.properties`
+
+## Importing into Eclipse
+
+Open an Eclipse instance and select File->New->Other. 
+
+_Img_
+
+In the dialog that opened select `Java Project from Existing Ant Buildfile` and click on `Next`
+
+_Img_
+
+In the next dialog select the path to your checked out `build.xml` file for `Ant buildfile` 
+
+_Img_
+
+After clicking on finish GKN should be available as project in Eclipse.
