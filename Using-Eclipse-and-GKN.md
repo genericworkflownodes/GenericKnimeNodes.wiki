@@ -23,14 +23,14 @@ You need to tell GKN where the KNIME SDK was installed. So please open the `buil
 
 Open an Eclipse instance and select File->New->Other. 
 
-_Img_
+![Select File->Import->Other in Eclipse](https://github.com/roettig/GenericKnimeNodes/wiki/images/File-Import.png)
 
 In the dialog that opened select `Java Project from Existing Ant Buildfile` and click on `Next`
 
-_Img_
+![Select Java Project from Existing Ant Buildfile](https://github.com/roettig/GenericKnimeNodes/wiki/images/FromExisitingAntBuildFile.png)
 
-In the next dialog select the path to your checked out `build.xml` file for `Ant buildfile` 
+In the next dialog select the path to your checked out `build.xml` file for `Ant buildfile` and select `Link to buildfile in the filesystem`
 
-_Img_
+![Add path to build.xml and select Link to buildfile in the filesystem](https://github.com/roettig/GenericKnimeNodes/wiki/images/NewDialog.png)
 
 After clicking on finish GKN should be available as project in Eclipse.
