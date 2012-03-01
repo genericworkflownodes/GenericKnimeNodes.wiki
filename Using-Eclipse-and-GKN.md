@@ -14,7 +14,8 @@ In order to install Apache Ant, please follow the [installation instructions](ht
 ### KNIME SDK
 In contrast to the normal [KNIME](http://knime.org/) distribution the KNIME SDK allows for the development of your own KNIME nodes.
 GKN requires the KNIME SDK for the node generation as well.
-Please [download](http://knime.org/downloads/overview) and extract it. 
+Please [download](http://knime.org/downloads/overview) and extract it.
+Remember the location as you will need to tell it to GKN.
 
 ## Configure your working copy
 
