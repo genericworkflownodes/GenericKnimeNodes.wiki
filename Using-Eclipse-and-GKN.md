@@ -19,7 +19,7 @@ Remember the location as you will need to tell it to GKN.
 
 ## Configure your working copy
 
-You need to tell GKN where the KNIME SDK was installed. So please open the `build.properties` file and set the `knimeSDKpath` variable to the path of your KNIME SDK. To prevent that git wants to add your changes to the `build.properties` file to the repository type 
+You need to tell GKN where the KNIME SDK was installed. So please open the `build.properties` file and set the `knimeSDKpath` variable to the path of your previously downloaded or already existing KNIME SDK. To prevent that git wants to add your changes to the `build.properties` file to the repository type 
 
 `git update-index --assume-unchanged build.properties`
 
