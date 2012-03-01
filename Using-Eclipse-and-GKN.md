@@ -7,11 +7,14 @@ We assume that you already cloned GKN to your local machine. If not please do so
 ## Prerequisites 
 
 ### ANT
-
-...
+"Apache Ant is a Java library and command-line tool whose mission is to drive processes described in build files as targets and extension points dependent upon each other." (http://ant.apache.org/)
+We use Ant as a build tool, especially to automate the creation of KNIME nodes out of your tool descriptions and command line tools.
+In order to install Apache Ant, please follow the [installation instructions](http://ant.apache.org/manual/install.html). 
 
 ### KNIME SDK
-GKN requires the [KNIME](http://knime.org/) SDK. So please [download](http://knime.org/downloads/overview) and extract it. 
+In contrast to the normal [KNIME](http://knime.org/) distribution the KNIME SDK allows for the development of your own KNIME nodes.
+GKN requires the KNIME SDK for the node generation as well.
+Please [download](http://knime.org/downloads/overview) and extract it. 
 
 ## Configure your working copy
 
