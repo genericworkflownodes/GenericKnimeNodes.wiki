@@ -33,7 +33,7 @@ In the dialog that opened select `Java Project from Existing Ant Buildfile` and 
 
 ![Select Java Project from Existing Ant Buildfile](https://github.com/roettig/GenericKnimeNodes/wiki/images/FromExisitingAntBuildFile.png)
 
-In the next dialog select the path to your checked out `build.xml` file for `Ant buildfile` and select `Link to buildfile in the filesystem`
+In the next dialog select the path to your checked out `build.xml` file for `Ant build file`, make sure `"javac" task found in target "buildbaseclasses" is selected` and tick `Link to buildfile in the filesystem`.
 
 ![Add path to build.xml and select Link to buildfile in the filesystem](https://github.com/roettig/GenericKnimeNodes/wiki/images/NewDialog.png)
 
