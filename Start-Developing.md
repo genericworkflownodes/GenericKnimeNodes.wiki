@@ -14,7 +14,7 @@ All your plugins will be loaded into this KNIME instance the way a user will see
 
 Now will be the moment to generate a first sample node with com.genericworkflownodes.knime.node_generator, and look whether it appears in the KNIME testing instance
 
-* Expand com.genericworkflownodes.knime.node_generator, right click on "Generate Sample - OpenMS.launch", and select Run As: Generate Sample - OpenMS. This will generate the plugins for KNIME in GenericKnimeNodes/build.
+* Expand com.genericworkflownodes.knime.node_generator, right click on "Generate Sample - OpenMS.launch", and select Run As: Generate Sample - OpenMS. This will generate, along with a fancy (harmless) red log output, the plugins for KNIME in GenericKnimeNodes/build.
 
 * The plugins in this folder can now be loaded in your workspace, which will also enable them in the KNIME testing instance (also via File - Import - From Existing Workspace - Root directory)
 
