@@ -23,3 +23,9 @@ Now will be the moment to generate a first sample node with com.genericworkflown
 ***
 
 If you are getting errors, first do a refresh on your workspace, and do Project - Clean to make Eclipse rebuild all the files, which it doesn't always do, generating errors that are not in the code.
+
+***
+
+***
+
+To commit new features, we use the git-flow style. See http://danielkummer.github.io/git-flow-cheatsheet/ and http://nvie.com/posts/a-successful-git-branching-model/.
