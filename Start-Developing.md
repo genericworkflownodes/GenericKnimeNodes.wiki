@@ -8,6 +8,8 @@ To start developing for GKN, the followings steps are required:
 
 * Load all the repository projects from the just generated folder in the SDK via File - Import - From Existing Workspace - Root directory
 
+* Add all shipped libraries in the "lib" folders of the plugins to their build path. 
+
 * Create a new Run Configuration called "KNIME testing instance" via Run - Run Configurations - New Launch Configuration (there's a little file icon in the top left, it has a golden plus), leave all the settings on default, except for "Program to Run" on the Main page, set Run a project to: org.knime.product.KNIME_PRODUCT. Extra settings can be found on http://tech.knime.org/test-your-node
 
 All your plugins will be loaded into this KNIME instance the way a user will see them, you can launch it via the Run - Run Configurations dialog.
@@ -23,7 +25,7 @@ Now will be the moment to generate a first sample node with com.genericworkflown
 ***
 
 If you are getting errors, first do a refresh on your workspace, and do Project - Clean to make Eclipse rebuild all the files, which it doesn't always do, generating errors that are not in the code.
-
+You might also need to change the runtime environment to Java SE 7.
 ***
 
 ***
