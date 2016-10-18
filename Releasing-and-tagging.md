@@ -4,3 +4,5 @@ Usually KNIME offers support for the latest two minor versions (e.g. at the time
 `knime-${KNIMEVERSION}`
 
 The `develop` branch should always be compatible with the latest KNIME version since its HEAD is used for the `trunk` builds of the Community Contributions.
+
+Since it is a linear tag-based approach, new features will not be merged to legacy releases of the GKN. That's life.
