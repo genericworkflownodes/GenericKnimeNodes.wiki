@@ -6,6 +6,7 @@ Usually KNIME offers support for the latest two minor versions (e.g. at the time
 The `develop` branch should always be compatible with the latest KNIME version since its HEAD is used for the `trunk` builds of the Community Contributions.
 
 Since it is a linear tag-based approach, new features will usually not be merged to legacy releases of the GKN. If there are important bugfixes for older versions:
+
 1. Think about if they are really important
 1. Branch off that release
 1. Try to merge the bugfix commits or incorporate the fixes from scratch
